@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>여의도 백팩 매장</title>
+<style>
+:root{
+  --bg:#f6f5f2; --card:#ffffff; --ink:#1c1c1c; --sub:#6b6b6b; --line:#e4e2dc;
+  --ok:#1f7a4d; --okbg:#e3f3ea; --est:#8a6a12; --estbg:#fbf1d6; --na:#8a8a8a; --nabg:#efeeea;
+  --acc:#2b4c7e;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#141414; --card:#1e1e1e; --ink:#ececec; --sub:#a0a0a0; --line:#2e2e2e;
+    --ok:#6fd19c; --okbg:#18301f; --est:#e6c264; --estbg:#33290f; --na:#9a9a9a; --nabg:#262626;
+    --acc:#8fb0e6;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#141414; --card:#1e1e1e; --ink:#ececec; --sub:#a0a0a0; --line:#2e2e2e;
+  --ok:#6fd19c; --okbg:#18301f; --est:#e6c264; --estbg:#33290f; --na:#9a9a9a; --nabg:#262626;
+  --acc:#8fb0e6;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  line-height:1.45;-webkit-text-size-adjust:100%}
+.wrap{max-width:640px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:22px;margin:0 0 4px}
+.lead{color:var(--sub);font-size:13px;margin:0 0 14px}
+.legend{display:flex;flex-wrap:wrap;gap:6px;font-size:12px;margin-bottom:16px}
+.tabs{display:flex;gap:6px;position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:2}
+.tabs button{flex:1;border:1px solid var(--line);background:var(--card);color:var(--ink);
+  padding:9px 0;border-radius:10px;font-size:14px;font-weight:600;cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#fff}
+h2{font-size:17px;margin:22px 0 8px}
+h3{font-size:13px;color:var(--sub);margin:14px 0 6px;font-weight:600}
+.item{background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:11px 13px;margin-bottom:7px}
+.row{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.name{font-weight:700;font-size:15px}
+.cat{font-size:11px;color:var(--sub);margin-left:4px;font-weight:500}
+.note{font-size:12.5px;color:var(--sub);margin-top:3px}
+.p{font-size:12px;font-weight:700;padding:3px 8px;border-radius:999px;white-space:nowrap;flex-shrink:0}
+.ok{color:var(--ok);background:var(--okbg)}
+.est{color:var(--est);background:var(--estbg)}
+.na{color:var(--na);background:var(--nabg)}
+.out .item{opacity:.75}
+.out .name{text-decoration:none}
+.foot{font-size:12px;color:var(--sub);margin-top:26px;border-top:1px solid var(--line);padding-top:12px}
+.foot a{color:var(--acc)}
+.foot ul{padding-left:18px;margin:6px 0}
+.hide{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>여의도 백팩 매장</h1>
+  <p class="lead">출근·가벼운 여행 겸용 · 20만 원 아래 위주 · 2026-12-04 정리</p>
+  <div class="legend">
+    <span class="p ok">확인</span><span>판매가 직접 확인</span>
+    <span class="p est">참고</span><span>받은 자료 기준, 미확인</span>
+    <span class="p na">-</span><span>가격 정보 없음</span>
+  </div>
+
+  <div class="tabs" role="group">
+    <button data-f="all" aria-pressed="true">전체</button>
+    <button data-f="h" aria-pressed="false">더현대</button>
+    <button data-f="i" aria-pressed="false">IFC몰</button>
+  </div>
+
+  <section data-m="h">
+    <h2>더현대 서울</h2>
+
+    <h3>B2</h3>
+    <div class="item"><div class="row"><div><span class="name">나이키 라이즈 · 아디다스 스타디움 · 뉴발란스</span><span class="cat">스포츠</span></div><span class="p est">10만 안팎</span></div><div class="note">가벼운 캐주얼·스포츠 백팩</div></div>
+    <div class="item"><div class="row"><div><span class="name">노스페이스 화이트라벨</span><span class="cat">아웃도어</span></div><span class="p ok">13-14만</span></div><div class="note">도심형 데이팩, 노트북 슬리브</div></div>
+    <div class="item"><div class="row"><div><span class="name">칼하트윕</span><span class="cat">캐주얼</span></div><span class="p ok">약 15만</span></div><div class="note">킥플립 백팩 정가 14.9만</div></div>
+    <div class="item"><div class="row"><div><span class="name">아르켓 (ARKET)</span><span class="cat">SPA</span></div><span class="p est">10-20만</span></div><div class="note">미니멀 나일론, 토트 겸용</div></div>
+    <div class="item"><div class="row"><div><span class="name">MLB · 디스이즈네버댓 · 마리떼 · 코닥x디오디</span><span class="cat">캐주얼</span></div><span class="p na">-</span></div></div>
+    <div class="item"><div class="row"><div><span class="name">PEER · EQL · 나이스웨더 · 하이츠 익스체인지 · 29CM HOME</span><span class="cat">편집숍</span></div><span class="p na">-</span></div><div class="note">잔스포츠·칼하트윕 등 여러 브랜드 한 번에 비교</div></div>
+
+    <h3>4F</h3>
+    <div class="item"><div class="row"><div><span class="name">몽벨</span><span class="cat">아웃도어</span></div><span class="p ok">5-10만</span></div><div class="note">초경량 데이팩. 가격은 일본 발매가 환산</div></div>
+    <div class="item"><div class="row"><div><span class="name">시에라디자인</span><span class="cat">아웃도어</span></div><span class="p ok">약 16만</span></div><div class="note">라센 코듀라 17L 15.9만</div></div>
+    <div class="item"><div class="row"><div><span class="name">노스페이스</span><span class="cat">아웃도어</span></div><span class="p est">10-20만</span></div><div class="note">20-28L 일상·트레일 겸용</div></div>
+    <div class="item"><div class="row"><div><span class="name">살로몬 · 스노우피크</span><span class="cat">아웃도어</span></div><span class="p est">10-20만</span></div></div>
+    <div class="item"><div class="row"><div><span class="name">EQL 퍼포먼스</span><span class="cat">편집숍</span></div><span class="p na">-</span></div><div class="note">아웃도어·기능성 브랜드 모아 보기</div></div>
+  </section>
+
+  <section data-m="i">
+    <h2>IFC몰</h2>
+    <div class="item"><div class="row"><div><span class="name">무신사 스탠다드</span><span class="cat">SPA · L2</span></div><span class="p est">10만 이하</span></div><div class="note">깔끔한 사각형, 노트북 수납</div></div>
+    <div class="item"><div class="row"><div><span class="name">무인양품</span><span class="cat">생활 · L1-L2</span></div><span class="p est">10만 이하</span></div><div class="note">무지 디자인, 발수 백팩, 캐리어 벨트</div></div>
+    <div class="item"><div class="row"><div><span class="name">유니클로 · 자라 · 에잇세컨즈 · H&amp;M</span><span class="cat">SPA · L1-L2</span></div><span class="p est">10만 이하</span></div><div class="note">심플한 나일론 데이팩</div></div>
+    <div class="item"><div class="row"><div><span class="name">나이키 IFC</span><span class="cat">스포츠 · L1</span></div><span class="p est">10만 안팎</span></div></div>
+    <div class="item"><div class="row"><div><span class="name">코스 (COS)</span><span class="cat">SPA · L1</span></div><span class="p est">10-20만</span></div><div class="note">나일론·레더 백팩</div></div>
+  </section>
+
+  <section class="out" data-m="x">
+    <h2>뺀 곳 (비쌈)</h2>
+    <div class="item"><div class="row"><div><span class="name">포터</span><span class="cat">더현대 B2</span></div><span class="p ok">35-64만</span></div></div>
+    <div class="item"><div class="row"><div><span class="name">만다리나덕</span><span class="cat">더현대 4F</span></div><span class="p ok">22-33만</span></div></div>
+    <div class="item"><div class="row"><div><span class="name">파타고니아</span><span class="cat">더현대 4F</span></div><span class="p ok">19-27만</span></div></div>
+    <div class="item"><div class="row"><div><span class="name">빈폴 · 헤지스 · 라코스테</span><span class="cat">더현대 4F</span></div><span class="p est">20-30만</span></div></div>
+    <div class="item"><div class="row"><div><span class="name">아크테릭스 · 투미</span><span class="cat">더현대 4F · 2F</span></div><span class="p na">-</span></div></div>
+  </section>
+
+  <div class="foot">
+    <ul>
+      <li>매장 입점: 더현대는 공식 층별안내 확인. IFC몰은 공식 안내 페이지가 열리지 않아 기사·관광 사이트로 확인(나이키 L1만 나이키 공식 확인)</li>
+      <li>"확인" 가격은 온라인 판매가·발매가. 매장가와 다를 수 있음</li>
+      <li>재고는 매장 문의</li>
+    </ul>
+    <a href="https://www.ehyundai.com/newPortal/DP/FG/FG000000_V.do?branchCd=B00140000">더현대 서울 층별안내</a>
+  </div>
+</div>
+<script>
+document.querySelectorAll('.tabs button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var f=b.dataset.f;
+    document.querySelectorAll('.tabs button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    document.querySelectorAll('section[data-m]').forEach(function(s){
+      var m=s.dataset.m;
+      s.classList.toggle('hide', !(f==='all' || m===f || (m==='x' && f==='h')));
+    });
+  });
+});
+</script>
+</body>
+</html>
